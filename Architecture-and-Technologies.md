@@ -1,4 +1,9 @@
-Vanilla JavaScript will be used for game logic. This game will also utilize HTML 5, CSS, three.js, and canvas to render the game onto the screen. 
+This project will be implemented with the following technologies: 
+
+* `Vanilla JavaScript` will be used for game logic
+* `HTML 5` for effects rendering
+* `CSS` for styling
+*  `three.js` and `canvas` to render the game onto the screen
 
 In addition to the entry file, there will be three scripts involved in this project:
 
